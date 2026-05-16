@@ -11,7 +11,7 @@
 ### 🧠 About Me
 
 - 🧩 Love experimenting with **new frameworks**, **backend architectures**, and **AI-integrated workflows**  
-- 🛠 Currently building an **AI Test Case Generator** that analyzes code and auto-creates test coverage  
+- 🛠 Currently building an **zaxion** a **deterministic system** reviews every pull request base on the user policy **Check zaxion at: [zaxion](https://zaxion.dev/)**
 - ⚙️ Exploring seamless integrations between **React**, **FastAPI**, and **PostgreSQL**  
 - 🌱 Always learning — because the stack never sleeps
 
@@ -19,7 +19,8 @@
 
 ### 📋 Developer Snapshot
 
-- 🔭 I’m currently working on **an AI Test Case Generator**  
+- 🔭 I’m currently working on **zaxion** a **deterministic system** reviews every pull request base on the user policy 
+**Check zaxion at: [zaxion](https://zaxion.dev/)**
 - 🌱 I’m currently learning **advanced FastAPI architecture** and **AI model integration for code analysis**  
 - 👯 I’m looking to collaborate on **AI-driven developer tools** and **open-source projects**  
 - 🤔 I’m looking for help with **enhancing AI code understanding and test prediction accuracy**  
