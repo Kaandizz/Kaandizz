@@ -35,7 +35,7 @@
 **Backend:** FastAPI, Node.js, Express  
 **Database:** PostgreSQL, SQLAlchemy, Alembic  
 **DevOps / Tools:** Docker, Git, GitHub Actions, Postman  
-**Other:** REST APIs, Recharts, JWT Auth, Cursor, VS Code  
+**Other:** REST APIs, Recharts, JWT Auth, VS Code  
 
 > 💬 *“Code should feel like magic — clear, powerful, and intentional.”*
 
